@@ -28,4 +28,32 @@ class Service {
 Dans l'exemple précédant, on donne dans le constructeur la database qui nous convient. On peut donc aisément modifier celle-ci sans toucher au code interne, ce qui rend la classe plus souple.
 Cette nouvelle structure simplifie également les tests en permettant l'usage de Mock.
 
+## PseudoCode
 
+### Injection via le constructeur
+
+```
+class Service {
+    dependency
+
+    constructor(dependency) {
+        this.dependency = dependency
+    }
+
+    doSomething() {
+        dependency.execute()
+    }
+}
+```
+
+### Injection via un setter
+
+```
+class Service {
+    dependency
+
+    setDependency(dep) {
+        this.dependency = dep
+    }
+}
+```
