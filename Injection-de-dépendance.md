@@ -57,3 +57,29 @@ class Service {
     }
 }
 ```
+
+## Code
+
+### Injection via constructeur
+
+```
+class Service {
+    private Database database;
+
+    public Service (Database database){
+        this.database = database;
+    }
+}
+```
+
+### Injection via un setter
+
+```
+class Service {
+    private Database database;
+
+    public void setDatabase(Database database) {
+        this.database = database;
+    }
+}
+```
