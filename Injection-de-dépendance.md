@@ -1,8 +1,8 @@
 # Injection de dépendance
 ## Problématique
-Une classe dépend fortement d'autres classes qu'elle crée elle même, ce qui résulte en une difficulté de test, de modification.
+Une classe **dépend fortement** d'autres classes qu'elle crée elle même, ce qui résulte en une difficulté de test, de modification.
 
-```
+```java
 class Service {
     private Database database = new Database();
 }
@@ -13,9 +13,9 @@ Dans l'exemple précédant, Service dépend fortement de Database. Afin de chang
 Cette structure ne permet pas l'usage de Mock, afin de tester Service il faudra utiliser une vraie base, ce qui complexifie les tests et les alourdissent.
 
 ## Principe
-On injecte directement à la classe ses dépendances au lieu qu'elle ne les crée elle même. 
+On **injecte** directement à la classe ses dépendances au lieu qu'elle ne les crée elle même. 
 
-```
+```java
 class Service {
     private Database database;
 
@@ -62,7 +62,7 @@ class Service {
 
 ### Injection via constructeur
 
-```
+```java
 class Service {
     private Database database;
 
@@ -74,7 +74,7 @@ class Service {
 
 ### Injection via un setter
 
-```
+```java
 class Service {
     private Database database;
 
