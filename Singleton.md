@@ -6,6 +6,8 @@ Le **singleton** éxiste pour répondre à deux problèmes courant dans la conce
 Pour ce faire, il faut que le constructeur de cette classe soit privé de sorte à ce qu'on puisse créer l'instance uniquement depuis sa propre classe, cette classe est ensuite stocké dans une variable static du type de la classe de sorte a s'assurer qu'elle ne change pas.
 On peut se retrouver à en avoir besoin lors de lien partager vers une même resource; par exmeple une base de données ou un fichier commun. On garantie qu'il n'existe qu'un seul accès vers la base de données par exemple. 
 
+## Principe : 
+
 Pour résoudre ces problèmes, le singleton utilise plusieurs principes :
 
 - Le constructeur est privé ce qui signifie que de nouvelles intances ne peuvent pas être crées cela empêche toute création non controlée et empêche new Singleton() d'être appelé de l'extérieur.
