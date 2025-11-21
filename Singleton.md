@@ -1,10 +1,10 @@
 # <u>Singleton</u> :
 ## Probleme que *Singleton* cherche à resoudre : 
-Le **singleton** éxiste pour répondre à deux problèmes courant dans la conception d'une application. Le premier est de s'assurer qu'il ne puisse exister qu'une seul instance d'une classe tout au long du cycle de vie de l'execution. Le second est d'assurer un accès à cette instance par toutes les classes dependantes. 
+Le **singleton** éxiste pour répondre à deux problèmes courant dans la conception d'une application. Le premier est de s'assurer qu'il ne puisse exister qu'une seule instance d'une classe tout au long du cycle de vie de l'éxecution. Le second est d'assurer un accès à cette instance par toutes les classes dependantes. 
 <br>
 
-Pour ce faire, il faut que le constructeur de cette classe soit privé de sorte à ce qu'on puisse créer l'instance uniquement depuis sa propre classe, cette classe est ensuite stocké dans une variable static du type de la classe de sorte a s'assurer qu'elle ne change pas.
-On peut se retrouver à en avoir besoin lors de lien partager vers une même resource; par exmeple une base de données ou un fichier commun. On garantie qu'il n'existe qu'un seul accès vers la base de données par exemple. 
+Pour ce faire, il faut que le constructeur de cette classe soit privé de sorte à ce qu'on puisse créer l'instance uniquement depuis sa propre classe, cette classe est ensuite stocké dans une variable static du type de la classe de sorte à s'assurer qu'elle ne change pas.
+Elle peut être utile lors de lien partager vers une même resource; par exmeple une base de données ou un fichier commun. On garantie qu'il n'existe qu'un seul accès vers la base de données par exemple. 
 
 ## Principe : 
 
